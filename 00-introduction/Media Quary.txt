@@ -1,0 +1,9 @@
+Mobile View	
+@media (min-width: 181px) and (max-width: 480px){
+	
+}
+
+Tablet View	
+@media (width: 768px){
+	
+}

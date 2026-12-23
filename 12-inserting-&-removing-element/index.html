@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inserting And Removing Elements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .box , .Created , .Second_created_by_javascript {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid black;
+        padding: 20px;
+        margin: 20px;
+    }       
+    .Second_created_by_javascript , .Created{
+        width: 60px;
+        height: 60px;
+        margin: 10px;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="box box1" style="display: flex;">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+        <div class="box">Box 4</div>
+        <div class="box">Box 5</div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        let div = document.createElement("div");
+        div.setAttribute("class" , "Created");
+        document.querySelector(".container").append(div);
+        document.querySelector(".Created").innerHTML = "I AM CREATED BY JAVASCRIPT CODE";
+        document.querySelector(".Created").style.backgroundColor = "red";
+        document.querySelector(".Created").style.color = "white";
+        let div2 = document.createElement("span");
+        div2.setAttribute("class" , "Second_created_by_javascript");
+        document.querySelector(".container").append(div2);
+        document.querySelector(".Second_created_by_javascript").style.backgroundColor = "purple";
+        document.querySelector(".Second_created_by_javascript").style.color = "white";
+        document.querySelector(".Second_created_by_javascript").innerHTML = "Second Div Created By Javascript"
+        let cont = document.querySelector(".container")
+        cont.insertAdjacentText("afterbegin" , "<p>I Am InsertAdjacent Text</p>")
+        
+
+    </script>
+</body>
+</html>
